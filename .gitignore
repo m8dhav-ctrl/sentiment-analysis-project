@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files (optional - include if you DON'T want to upload them)
+model.pkl
+vectorizer.pkl
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
